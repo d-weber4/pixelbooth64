@@ -1,0 +1,1 @@
+{"dependencies":{"@capacitor/android":"^8.0.0","@capacitor/core":"^8.0.0"},"description":"PixelBooth 64 - retro photo booth (web app + Capacitor Android wrap)","devDependencies":{"@capacitor/cli":"^8.0.0"},"name":"pixelbooth64","private":true,"scripts":{"stage-web":"mkdir -p www && cp index.html manifest.json sw.js icon.svg www/"},"version":"1.0.0"}
